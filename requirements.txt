@@ -1,0 +1,5 @@
+# RPG Game - Dependências
+# Python 3.8+
+
+# Não há dependências externas para este projeto
+# O jogo utiliza apenas a biblioteca padrão do Python
